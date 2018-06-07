@@ -1,4 +1,4 @@
-### prepare environment
+### 1. prepare environment
 * Ubuntu 16.04 and Python2.7 32bit
 
 * map: code - developer
@@ -13,7 +13,7 @@
 
     pip install flask
 
-### generate tmp files
+### 2. generate tmp files
 * create a folder called "testDataForCompass" at ~/
 
 * git clone c/c++ repos
@@ -32,7 +32,7 @@
 
 ** typically, you should adjust the ~/ since it is various in different PC
 
-### run service
+### 3. run service
 * run flask app
 
     cd Code-Compass/compass/webApp
