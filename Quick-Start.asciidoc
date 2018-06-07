@@ -20,7 +20,7 @@
 
 * generate tmp files into the folder
 
-AST.json and file_path.json
+** AST.json and file_path.json
 
 nodes.json and edges.json
 
