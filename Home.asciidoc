@@ -1,4 +1,4 @@
-Welcome to the Code-Compass wiki!
+# Quick Start
 
 ### prepare environment
 
