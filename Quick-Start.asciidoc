@@ -1,7 +1,9 @@
 ### prepare environment
+0. Ubuntu 16.04, python2.7 32bit
+
 1. map: code - developer
 
-    pip install flask
+
 
 2. map: code - structure
 
@@ -9,7 +11,7 @@
 
 3. web service
 
-
+    pip install flask
 
 ### generate temp files
 
