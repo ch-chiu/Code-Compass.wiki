@@ -13,6 +13,15 @@
 
     pip install flask
 
-### generate temp files
+### generate tmp files
+1. create a folder called "testDataForCompass" at ~/
+
+2. git clone c/c++ repos
+
+3. generate tmp files into the folder
+
+4. modify the path into the source code
 
 ### run service
+    cd Code-Compass/compass/webApp
+    sudo python app.py
