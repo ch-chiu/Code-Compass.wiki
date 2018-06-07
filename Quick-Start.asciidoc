@@ -20,13 +20,13 @@
 
 3. generate tmp files into the folder
 
-AST.json and file_path.json
+*AST.json and file_path.json*
 
-nodes.json and edges.json
+*nodes.json and edges.json*
 
     python createSemanticGraph.py
 
-code2pr.json
+*code2pr.json*
 
 4. modify the path into the source code
 
