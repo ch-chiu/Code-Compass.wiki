@@ -31,6 +31,8 @@
     
     $ python hook/line_info.py
 
+(The generated json files are all in Code-Compass/compass/hook/jsons)
+
 ** nodes.json and edges.json
 
     $ python createSemanticGraph.py
