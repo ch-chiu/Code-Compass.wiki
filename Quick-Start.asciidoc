@@ -1,5 +1,5 @@
 ### 1. Prepare Environment
-* Ubuntu 16.04 and Python3.6 32bit
+* Ubuntu 16.04 and Python2.7 32bit
 
 * map: code - developer
 
@@ -25,13 +25,11 @@
 
 ** AST.json, uAST.json and file_path.json
 
-    $ cd Code-Compass/compass/hook
-    $ python main.py --tojson c_file_dir True
+    $ python hook/main.py --tojson c_file_dir True
 
 ** line_dict_new.json
     
-    $ cd Code-Compass/compass/hook
-    $ python line_info.py
+    $ python hook/line_info.py
 
 ** nodes.json and edges.json
 
