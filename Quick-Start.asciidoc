@@ -25,7 +25,7 @@
 
 ** nodes.json and edges.json
 
-    python createSemanticGraph.py
+    $ python createSemanticGraph.py
 
 ** code2pr.json
 
@@ -36,8 +36,8 @@
 ### 3. Run Service
 * run flask app
 
-    cd Code-Compass/compass/webApp
+    $ cd Code-Compass/compass/webApp
 
-    sudo python app.py
+    $ sudo python app.py
 
 * access IP with Chrome
