@@ -29,7 +29,8 @@
 ** code2pr.json
 
 * modify the path in the source code
-typically, you should change your ~/ since this term is various in different PC
+
+typically, you should change the ~/ since it is various in different PC
 
 ### run service
 * run flask app
