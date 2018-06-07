@@ -21,7 +21,14 @@
 
 * generate tmp files into the folder
 
-** AST.json and file_path.json
+** AST.json, uAST.json and file_path.json
+
+    $ cd Code-Compass/compass/hook
+    $ python main.py --tojson c_file_dir True
+
+** line_dict_new.json
+
+    $ python line_info.py
 
 ** nodes.json and edges.json
 
