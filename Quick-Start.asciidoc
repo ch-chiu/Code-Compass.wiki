@@ -28,7 +28,7 @@
 
 ** code2pr.json
 
-* modify the path into the source code
+* modify the path in the source code
 
 ### run service
 * run flask app
