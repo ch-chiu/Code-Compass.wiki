@@ -1,15 +1,15 @@
 ### prepare environment
-0. Ubuntu 16.04 and Python2.7 32bit
+* Ubuntu 16.04 and Python2.7 32bit
 
-1. map: code - developer
-
-
-
-2. map: code - structure
+* map: code - developer
 
 
 
-3. web service
+* map: code - structure
+
+
+
+* web service
 
     pip install flask
 
@@ -20,13 +20,13 @@
 
 * generate tmp files into the folder
 
-  AST.json and file_path.json
+AST.json and file_path.json
 
-  nodes.json and edges.json
+nodes.json and edges.json
 
     python createSemanticGraph.py
 
-  code2pr.json
+code2pr.json
 
 * modify the path into the source code
 
