@@ -37,7 +37,13 @@
 
     $ python createSemanticGraph.py
 
+** pull_request.json
+    
+    $ python git_tool/pull_request/get_pull_request.py
+
 ** code2pr.json
+
+    $ python git_tool/pull_request/get_pr_code.py
 
 * modify the path in the source code
 
