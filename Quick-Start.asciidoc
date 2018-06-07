@@ -14,9 +14,9 @@
     pip install flask
 
 ### 2. Generate Tmp Files
-* create a folder called "testDataForCompass" at ~/
+* create a folder called "testDataForCompass" in ~/
 
-* git clone c/c++ repos
+* git clone c/c++ repos in the folder
 
 * generate tmp files into the folder
 
