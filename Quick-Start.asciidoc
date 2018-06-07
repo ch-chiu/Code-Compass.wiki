@@ -23,6 +23,9 @@
 4. modify the path into the source code
 
 ### run service
+1. run flask app
     cd Code-Compass/compass/webApp
 
     sudo python app.py
+
+2. access ip with chrome
