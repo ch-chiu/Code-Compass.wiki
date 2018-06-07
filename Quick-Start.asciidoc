@@ -22,18 +22,18 @@
 
 ** AST.json and file_path.json
 
-nodes.json and edges.json
+** nodes.json and edges.json
 
     python createSemanticGraph.py
 
-code2pr.json
+** code2pr.json
 
 * modify the path into the source code
 
 ### run service
-1. run flask app
+* run flask app
     cd Code-Compass/compass/webApp
 
     sudo python app.py
 
-2. access ip with chrome
+* access ip with chrome
