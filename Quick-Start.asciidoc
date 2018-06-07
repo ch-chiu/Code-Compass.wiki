@@ -3,7 +3,8 @@
 
 * map: code - developer
 
-
+    $ sudo apt-get install clang
+    $ sudo pip install graphviz
 
 * map: code - structure
 
