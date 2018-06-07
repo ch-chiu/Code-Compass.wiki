@@ -12,7 +12,7 @@
 
 * web service
 
-    pip install flask
+    $ sudo pip install flask
 
 ### 2. Generate Tmp Files
 * create a folder called "testDataForCompass" in ~/
