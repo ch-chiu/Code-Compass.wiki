@@ -1,5 +1,3 @@
-# Quick Start
-
 ### prepare environment
 
 ### generate temp files
