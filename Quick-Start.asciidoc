@@ -7,8 +7,10 @@
     $ sudo pip install graphviz
 
 * map: code - structure
-
-
+    
+    $ sudo pip install gensim
+    $ sudo pip install nltk
+    $ sudo pip install mysql
 
 * web service
 
