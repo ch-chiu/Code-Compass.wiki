@@ -1,4 +1,15 @@
 ### prepare environment
+1. map: code - developer
+
+    pip install flask
+
+2. map: code - structure
+
+
+
+3. web service
+
+
 
 ### generate temp files
 
