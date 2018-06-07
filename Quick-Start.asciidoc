@@ -34,6 +34,7 @@
 
 ### run service
 * run flask app
+
     cd Code-Compass/compass/webApp
 
     sudo python app.py
