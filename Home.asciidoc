@@ -1,7 +1,7 @@
 Welcome to the Code-Compass wiki!
 
-# prepare environment
+### prepare environment
 
-# generate temp files
+### generate temp files
 
-# run service
+### run service
