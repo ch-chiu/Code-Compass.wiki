@@ -29,7 +29,8 @@
     $ python main.py --tojson c_file_dir True
 
 ** line_dict_new.json
-
+    
+    $ cd Code-Compass/compass/hook
     $ python line_info.py
 
 ** nodes.json and edges.json
