@@ -14,21 +14,21 @@
     pip install flask
 
 ### generate tmp files
-1. create a folder called "testDataForCompass" at ~/
+* create a folder called "testDataForCompass" at ~/
 
-2. git clone c/c++ repos
+* git clone c/c++ repos
 
-3. generate tmp files into the folder
+* generate tmp files into the folder
 
-*AST.json and file_path.json*
+AST.json and file_path.json
 
-*nodes.json and edges.json*
+nodes.json and edges.json
 
     python createSemanticGraph.py
 
-*code2pr.json*
+code2pr.json
 
-4. modify the path into the source code
+* modify the path into the source code
 
 ### run service
 1. run flask app
