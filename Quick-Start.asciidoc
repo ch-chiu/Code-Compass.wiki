@@ -1,5 +1,5 @@
 ### prepare environment
-0. Ubuntu 16.04 and python2.7 32bit
+0. Ubuntu 16.04 and Python2.7 32bit
 
 1. map: code - developer
 
