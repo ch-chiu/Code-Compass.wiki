@@ -30,7 +30,7 @@
 
 * modify the path in the source code
 
-** typically, you should change the ~/ since it is various in different PC
+** typically, you should adjust the ~/ since it is various in different PC
 
 ### run service
 * run flask app
