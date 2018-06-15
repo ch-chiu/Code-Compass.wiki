@@ -1,5 +1,5 @@
 ### 1. Prepare Environment
-* Ubuntu 16.04 and Python2.7 32bit
+* Ubuntu 16.04 and Python3 32bit
 
 * map: code - developer
 
