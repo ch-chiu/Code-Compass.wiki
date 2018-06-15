@@ -27,7 +27,11 @@
 ### 2. Generate Tmp Files
 * create a folder called "testDataForCompass" in ~/
 
-* git clone c/c++ repos in the folder
+* git clone c/c++ repos in the folder, for example:
+    
+    $ git clone https://github.com/openvswitch/ovs.git
+    $ git clone https://github.com/ceph/ceph.git
+    $ git clone https://github.com/google/protobuf.git
 
 * generate tmp files into the folder
 
