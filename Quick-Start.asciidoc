@@ -13,6 +13,7 @@
     
     $ sudo pip install gensim
     $ sudo pip install nltk
+    $ sudo apt-get install mysql-server
     $ sudo pip install mysql
 
 * web service
