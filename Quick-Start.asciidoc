@@ -47,6 +47,7 @@
 
 ** nodes.json and edges.json
 
+    modify "/home/user0" in createSemanticGraph.py as "/home/{your username in ubuntu}" 
     $ python createSemanticGraph.py
 
 ** pull_request.json
