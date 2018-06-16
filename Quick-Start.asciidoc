@@ -37,11 +37,13 @@
 
 ** AST.json, uAST.json and file_path.json
 
-    $ python hook/main.py --tojson c_file_dir True
+    $ cd compass/hook
+    $ python main.py --tojson c_file_dir True
 
 ** line_dict_new.json
     
-    $ python hook/line_info.py
+    $ cd compass/hook
+    $ python line_info.py
 
 ** nodes.json and edges.json
 
