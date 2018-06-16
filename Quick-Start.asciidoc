@@ -29,6 +29,7 @@
 
 * git clone c/c++ repos in the folder, for example:
     
+    $ cd ~/testDataForCompass
     $ git clone https://github.com/openvswitch/ovs.git
     $ git clone https://github.com/ceph/ceph.git
     $ git clone https://github.com/google/protobuf.git
@@ -38,7 +39,7 @@
 ** AST.json, uAST.json and file_path.json
 
     $ cd Code-Compass/compass/hook
-    $ python main.py --tojson c_file_dir True
+    $ python main.py --tojson testDataForCompass True
 
 ** line_dict_new.json
     
