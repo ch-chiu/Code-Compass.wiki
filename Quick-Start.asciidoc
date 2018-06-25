@@ -39,7 +39,7 @@
 ** AST.json, uAST.json and file_path.json
 
     $ cd Code-Compass/compass/hook
-    $ python main.py --tojson testDataForCompass True
+    $ python main.py --tojson ~/testDataForCompass True
 
 ** line_dict_new.json
     
